@@ -1,0 +1,48 @@
+/* UI Skills — 20 Curated 5-Stop Gradients
+ * Distilled from @lutzvis / gradientarchive.com palettes as alternatives to
+ * generic AI purple gradients for editorial or brand work.
+ */
+
+:root {
+  --grad-blue-crossing: linear-gradient(180deg, #D7ECF4 0%, #4577D2 25%, #1A42AC 50%, #133495 75%, #0A0B0F 100%);
+  --grad-hot-silk:      linear-gradient(180deg, #F6AF56 0%, #D8473F 25%, #A61446 50%, #7C0639 75%, #120023 100%);
+  --grad-venom:         linear-gradient(180deg, #E7F8DD 0%, #5BEE79 25%, #1BAB56 50%, #0D6236 75%, #010806 100%);
+  --grad-rose-flare:    linear-gradient(180deg, #F7F2F2 0%, #F6A2C2 25%, #CD6FC7 50%, #7846D2 75%, #382DA8 100%);
+  --grad-riptide:       linear-gradient(180deg, #D8F5F3 0%, #3EA3E1 25%, #2475C4 50%, #1A5CAC 75%, #080D14 100%);
+  --grad-molten-edge:   linear-gradient(180deg, #EBAE39 0%, #C32C53 25%, #9D2A69 50%, #2E1E91 75%, #05020D 100%);
+  --grad-fever-silk:    linear-gradient(180deg, #F9B4C2 0%, #E2618B 25%, #BB6461 50%, #AC2161 75%, #6A2E27 100%);
+  --grad-neon-layers:   linear-gradient(180deg, #EB863D 0%, #B42986 25%, #7E29B6 50%, #4B1AD3 75%, #140357 100%);
+  --grad-polar-glass:   linear-gradient(180deg, #A8F69B 0%, #82B367 25%, #A33EA2 50%, #0B6047 75%, #172F4C 100%);
+  --grad-blue-dream:    linear-gradient(180deg, #B8DDFB 0%, #678FF2 25%, #1A57DF 50%, #8C5B8F 75%, #0F1F4B 100%);
+  --grad-black-satin:   linear-gradient(180deg, #8E9097 0%, #5D5F66 25%, #3E3F46 50%, #1F2029 75%, #030304 100%);
+  --grad-sweep:         linear-gradient(180deg, #F4F2ED 0%, #F76F52 25%, #B141D7 50%, #3343E6 75%, #0C196B 100%);
+  --grad-light-river:   linear-gradient(180deg, #E5F1F9 0%, #9AC44B 25%, #5FA1CF 50%, #5E8647 75%, #193924 100%);
+  --grad-sorbet:        linear-gradient(180deg, #69C8FE 0%, #F44E8D 25%, #D553DD 50%, #6368FA 75%, #7A65FB 100%);
+  --grad-clear-wave:    linear-gradient(180deg, #F5F9FE 0%, #BFD5FE 25%, #9EB6FE 50%, #839AFE 75%, #736BF1 100%);
+  --grad-red-fan:       linear-gradient(180deg, #E9CAEF 0%, #9D3ECD 25%, #B22A26 50%, #860F13 75%, #100607 100%);
+  --grad-dream-veil:    linear-gradient(180deg, #FAB2BF 0%, #DB6C7D 25%, #8762F1 50%, #E66180 75%, #6E3932 100%);
+  --grad-ice-edge:      linear-gradient(180deg, #E4EED2 0%, #108EF0 25%, #0E52EC 50%, #0A3EB7 75%, #01040B 100%);
+  --grad-violet-break:  linear-gradient(180deg, #EFD8F2 0%, #8352CF 25%, #6430BA 50%, #401888 75%, #09070F 100%);
+  --grad-gold-edge:     linear-gradient(180deg, #F0E8CE 0%, #E95E14 25%, #C7470E 50%, #681D06 75%, #050201 100%);
+}
+
+.grad-blue-crossing { background: var(--grad-blue-crossing); }
+.grad-hot-silk      { background: var(--grad-hot-silk); }
+.grad-venom         { background: var(--grad-venom); }
+.grad-rose-flare    { background: var(--grad-rose-flare); }
+.grad-riptide       { background: var(--grad-riptide); }
+.grad-molten-edge   { background: var(--grad-molten-edge); }
+.grad-fever-silk    { background: var(--grad-fever-silk); }
+.grad-neon-layers   { background: var(--grad-neon-layers); }
+.grad-polar-glass   { background: var(--grad-polar-glass); }
+.grad-blue-dream    { background: var(--grad-blue-dream); }
+.grad-black-satin   { background: var(--grad-black-satin); }
+.grad-sweep         { background: var(--grad-sweep); }
+.grad-light-river   { background: var(--grad-light-river); }
+.grad-sorbet        { background: var(--grad-sorbet); }
+.grad-clear-wave    { background: var(--grad-clear-wave); }
+.grad-red-fan       { background: var(--grad-red-fan); }
+.grad-dream-veil    { background: var(--grad-dream-veil); }
+.grad-ice-edge      { background: var(--grad-ice-edge); }
+.grad-violet-break  { background: var(--grad-violet-break); }
+.grad-gold-edge     { background: var(--grad-gold-edge); }

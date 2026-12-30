@@ -1,0 +1,135 @@
+/* UI Skills — Reusable Micro-Interaction Utilities
+ * Pair with css/tokens.css. Honors prefers-reduced-motion and hover/pointer capabilities.
+ */
+
+/* 1. Tactile button press (GPU transform only, no layout shift) */
+.ui-press {
+  transition: transform var(--dur-press, 120ms) var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+              background-color var(--dur-fast, 150ms) ease,
+              border-color var(--dur-fast, 150ms) ease;
+}
+
+.ui-press:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* 2. Hover feedback gated to fine pointers (no sticky hover on touch) */
+@media (hover: hover) and (pointer: fine) {
+  .ui-hover-surface {
+    transition: background-color var(--dur-fast, 150ms) ease;
+  }
+  .ui-hover-surface:hover {
+    background-color: var(--surface-subtle, rgba(0, 0, 0, 0.04));
+  }
+}
+
+/* 3. Balanced headlines & pretty paragraphs (no orphan words) */
+.ui-balance {
+  text-wrap: balance;
+}
+
+.ui-pretty {
+  text-wrap: pretty;
+}
+
+/* 4. Tabular numerals for tables, counters, prices, and grouped codes */
+.ui-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 5. Optical alignment nudges for asymmetric icons (e.g. play triangle) */
+.ui-optical-play {
+  transform: translateX(1px);
+}
+
+/* 6. Soft card elevation over harsh borders */
+.ui-card {
+  background: var(--surface-card, #fff);
+  border-radius: var(--radius-lg, 12px);
+  box-shadow: var(--shadow-card);
+}
+
+/* 7. Blurry-to-sharp media reveal (toggle .is-loaded on image onload) */
+.ui-blur-reveal {
+  filter: blur(12px);
+  transform: scale(1.04);
+  transition: filter var(--dur-overlay, 280ms) var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+              transform var(--dur-overlay, 280ms) var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+.ui-blur-reveal.is-loaded {
+  filter: blur(0);
+  transform: scale(1);
+}
+
+/* 8. Scroll-edge fades (signal horizontal or vertical overflow) */
+.ui-fade-x {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 16px, #000 calc(100% - 24px), transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 16px, #000 calc(100% - 24px), transparent 100%);
+}
+
+.ui-fade-right {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent 100%);
+}
+
+.ui-fade-bottom {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
+}
+
+/* 9. Popover entrance from scale(0.96), never scale(0) */
+.ui-popover {
+  transform-origin: var(--transform-origin, top center);
+  transition: opacity var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1)),
+              transform var(--dur-fast, 150ms) var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+@starting-style {
+  .ui-popover {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+
+/* 10. Directional slide transitions (forward = left, back = right) */
+@keyframes ui-slide-forward {
+  from { opacity: 0; transform: translateX(16px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes ui-slide-back {
+  from { opacity: 0; transform: translateX(-16px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.ui-enter-forward {
+  animation: ui-slide-forward var(--dur-base, 200ms) var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+.ui-enter-back {
+  animation: ui-slide-back var(--dur-base, 200ms) var(--ease-out, cubic-bezier(0.23, 1, 0.32, 1));
+}
+
+/* 11. Reduced-motion fallback: keep gentle opacity, drop positional/scale motion */
+@media (prefers-reduced-motion: reduce) {
+  .ui-press:active:not(:disabled) {
+    transform: none;
+  }
+
+  .ui-blur-reveal {
+    filter: none;
+    transform: none;
+    transition: opacity var(--dur-fast, 150ms) ease;
+  }
+
+  .ui-enter-forward,
+  .ui-enter-back {
+    animation-name: ui-fade-only;
+  }
+
+  @keyframes ui-fade-only {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+}
