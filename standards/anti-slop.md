@@ -31,29 +31,39 @@ When reviewing an existing screen, rank issues by layer (never repaint a hollow 
 
 ### Layer 3 — Conceptual (Product truth & copy)
 - **Hollow hero claims** ("Build the future of work", "Operational clarity without the clutter") → replace with concrete user outcome.
-- **Abstract or fake demo visuals** (floating blurred cards, meaningless charts) → show real product state or live interactive output.
-- **Missing real states** → verify empty, loading, error, filtered (`2 of 8`), disabled, and permission-denied states exist.
+- **Greeting banners** ("Good morning, Dave! 👋 Here's what's happening today.") → skip the greeting and open directly with the work ("5 repairs today").
+- **Abstract or fake demo visuals** (floating blurred cards, meaningless charts, hand-drawn SVG/gradient fakes where a real photo belongs) → show real product state, real photography, or live interactive output.
+- **Missing real states** → verify empty, loading (one cohesive skeleton rhythm, reserved media heights so nothing shifts), error, filtered (`2 of 8`), disabled, and permission-denied states exist.
 - **Wrong starting point** → operational dashboards should open *inside the task*, not behind a marketing hero.
+- **Ephemeral filter state** → keep active filters, search, and tabs in the URL so reload, back navigation, and sharing work.
 
 ### Layer 2 — Structural (Composition & hierarchy)
 - **Default 3-box feature grid / bento grid / KPI row** used regardless of content → match layout to the actual comparison or workflow.
 - **Card-wrapping everything** → not every list or key-value block belongs inside a bordered rounded card; use spacing and alignment first.
-- **Buried primary action** → keep the deciding action visible next to the data it acts on.
-- **Mixed alignment** → don't mix centered headers with left-aligned body blocks arbitrarily.
+- **Nested modals** → never open a modal from inside another modal (or stack a confirm dialog on top); use inline controls, drawers, or popovers.
+- **Disconnected controls & buried actions** → put controls next to what they change (avoid detached "Quick actions" boxes), make full list rows clickable instead of tiny right-edge `View` buttons, and keep **one** primary button per screen.
+- **Inconsistent shell & alignment** → keep every page/tab the same container width, align labels/inputs/buttons to exact shared grid lines, reuse one component for identical control types (don't mix toggle + checkbox + dropdown for sibling booleans), and avoid cramped inner scrollbars.
 - **Duplicate chrome** → remove redundant subtitles, wrapper boxes, or repeated counts (`All 8` next to an 8-item list).
 
 ### Layer 1 — Visual (Surface tells)
 Avoid these defaults *unless explicitly requested by the brief*:
-- Default purple/indigo gradient washes or neon glows on dark cards
+- Default purple/indigo gradient washes, neon glows, or default warm-beige + serif + terracotta ("beige is the new AI slop") when the brand doesn't call for it
+- Decorative grid/dot-paper backgrounds behind content
+- Colored left-border strips on cards or rows
 - Floating glassmorphism panels in operational apps
 - Oversized radii (`20px+`) and pill buttons everywhere
 - Tracked-out ALL-CAPS eyebrow labels above every heading
 - Numbered `01 / 02 / 03` markers on items that are not actually a sequence
 - Single-word italic/colored accent gimmick in every headline
+- Emoji used as UI icons, or the sparkles icon (`✨`) for AI actions (name the action plainly: "Summarize", "Shorten")
+- Fake pulsing "live" status dots when nothing is actually streaming
+- Status badges on every normal row — **badges are for exceptions** (`Delayed`, `Overdue`), not routine `Delivered` / `On time` rows; use color only for meaning
+- Too many font sizes (stick to a tight 2–3 size hierarchy per card/screen) or mixed date/number formats (`Jan 4, 2027` next to `01/05/27`, `$1,250.00` next to `980 USD`)
 - `→` appended mechanically to every button/link label
-- Middle-dot (`A · B · C`) or em-dash (`WORD — fragment`) metadata spam
+- Middle-dot (`A · B · C`), pipe (`|`), or em-dash (`WORD — fragment`) metadata spam
 - Dramatic `24px+` drop shadows or gradient borders
 - Status dots built with CSS `::before` hacks instead of semantic indicators
+- Fading/staggering every section in on page load, or firing toasts for obvious visual state changes (like toggling a switch)
 
 ## 4. Safe defaults for operational interfaces
 
