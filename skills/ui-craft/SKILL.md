@@ -32,6 +32,7 @@ Before touching styles or layout, inspect the repository's existing design syste
 - **Motion gate:** 0ms on 100+/day and keyboard actions; stop fading every section in on load; animate only GPU `transform`/`opacity`; never `scale(0)`, `ease-in`, or `transition: all`; keep everyday UI `<= 300ms` using `cubic-bezier(0.23, 1, 0.32, 1)`; always ship `prefers-reduced-motion` and `@media (hover: hover) and (pointer: fine)`.
 - **Micro-interactions:** tactile press feedback (`scale(0.97)` over `100–150ms`), inline button save states with fixed `min-width`, no toast for obvious state changes (like flipping a toggle), Undo over confirm dialogs for reversible actions, on-blur validation (clear on input), `text-wrap: balance` on headings, `text-wrap: pretty` on body copy, `tabular-nums` on numbers, one cohesive loading skeleton with reserved image heights (zero layout shift), scroll-edge fades, blurry-to-sharp media reveals, and forgiving input parsing.
 - **Copy & states:** plain active verbs, consistent action vocabulary across the whole flow, actionable non-apologetic errors, and real empty/loading/error/filtered states.
+- **Perceived speed & architecture:** for async/networked flows, pair with `perceived-performance` (`standards/perceived-performance.md`); when setting up or refactoring a component library, pair with `design-system-architecture`.
 
 ## 3. Pre-ship check
 

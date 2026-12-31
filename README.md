@@ -31,6 +31,8 @@ Update later with `git -C ~/src/ui-skills pull`.
 - [`ui-craft`](skills/ui-craft/SKILL.md) — Build intentional, high-craft UI (surface mode, token spec, motion gate, micro-interactions, and pre-ship checks)
 - [`ui-review`](skills/ui-review/SKILL.md) — Read-only UI critique and anti-slop audit ranked from deepest broken layer upward (Brand → Conceptual → Structural → Visual → Motion/Accessibility)
 - [`better-microcopy`](skills/better-microcopy/SKILL.md) — Write, implement, or review product UI copy (controls, dialogs, errors, empty states, permissions, and feedback)
+- [`design-system-architecture`](skills/design-system-architecture/SKILL.md) — Structure or audit a UI codebase for coding-agent reliability (router `AGENTS.md`, lint-enforced boundaries/tokens, colocated typed docs, and vertical UI layering)
+- [`perceived-performance`](skills/perceived-performance/SKILL.md) — Make interfaces feel instant with 20 perceived-performance patterns (optimistic UI, prefetching, stale-while-revalidate, streaming, skeletons, virtualization, background tasks, and zero-CLS)
 
 ## Reference Standards & Drop-in CSS
 
@@ -42,6 +44,7 @@ Optional deeper documentation and reusable CSS utilities backing the skills:
 | [`standards/anti-slop.md`](standards/anti-slop.md) | 3-layer AI-slop taxonomy (Conceptual → Structural → Visual), surface modes, and operational UI defaults |
 | [`standards/motion.md`](standards/motion.md) | Motion engineering gate (frequency, purpose, GPU-only properties, curves, durations, springs, reduced motion) |
 | [`standards/micro-interactions.md`](standards/micro-interactions.md) | 17 high-leverage UI details AI skips by default, with concrete implementation patterns |
+| [`standards/perceived-performance.md`](standards/perceived-performance.md) | 20 perceived-performance patterns ("instant feel") with latency thresholds, safety guardrails, and tests |
 | [`standards/copy-and-states.md`](standards/copy-and-states.md) | Interface copywriting, empty states, error handling, and action naming |
 | [`css/tokens.css`](css/tokens.css) | 4/8px spacing scale, radii, soft elevation, focus ring, dark mode, and motion curves |
 | [`css/micro-interactions.css`](css/micro-interactions.css) | CSS utilities for press feedback, balanced headlines, scroll fades, blur-up images, and hover-gated motion |
